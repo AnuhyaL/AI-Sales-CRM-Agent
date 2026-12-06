@@ -1,0 +1,31 @@
+Verdant Tech Solutions - Frequently Asked Questions
+
+Q: Do you sign NDAs before discussing a project?
+A: Yes. We sign a mutual NDA before any detailed requirement discussion. Our standard NDA can be shared within one business day.
+
+Q: Who owns the source code after the project?
+A: The client owns 100% of the source code and intellectual property once the final invoice is paid.
+
+Q: Do you offer support after launch?
+A: Every project includes 3 months of free bug-fix support. After that, annual maintenance contracts are available at 18% of the project value per year, with a guaranteed 4-hour response time for critical issues.
+
+Q: Can you work with our existing development team?
+A: Yes. We offer team augmentation where our developers join your team on a monthly contract. Senior developers are billed at $14,000 per month.
+
+Q: How do you run projects?
+A: We follow two-week Agile sprints with a demo at the end of every sprint. Each client gets a dedicated project manager and access to a shared Jira board.
+
+Q: What is your refund policy?
+A: The upfront payment is refundable if the project is cancelled before the requirement sign-off. After sign-off, completed milestones are non-refundable.
+
+Q: Do you provide hosting?
+A: We set up hosting on the client's own AWS, Azure or GCP account so that the client retains full control. Managed hosting is available from $99 per month.
+
+Q: How quickly can you start?
+A: For most projects we can start within 7 to 10 business days of receiving the signed proposal and upfront payment.
+
+Q: Which industries have you worked with?
+A: Real estate, healthcare, education, manufacturing, retail and fintech. We have delivered more than 180 projects since 2017.
+
+Q: How can I contact the sales team?
+A: Email sales@verdanttech.example or call +1 (512) 555-0100, Monday to Friday, 9:00 AM to 6:00 PM Central Time.

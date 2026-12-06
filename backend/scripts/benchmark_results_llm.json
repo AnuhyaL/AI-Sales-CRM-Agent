@@ -1,0 +1,118 @@
+{
+  "extraction": {
+    "eval_inquiries": 40,
+    "field_accuracy_pct": {
+      "service": 97.5,
+      "budget": 100.0,
+      "location": 100.0,
+      "intent": 97.5,
+      "urgency": 95.0
+    },
+    "overall_field_accuracy_pct": 98.0,
+    "hot_warm_cold_category_agreement_pct": 95.0,
+    "category_within_one_tier_pct": 100.0,
+    "invented_values_when_not_stated_pct": 0.0,
+    "mode": "llm",
+    "llm_extractions_succeeded": 40,
+    "misses": [
+      {
+        "msg": "Google Ads and social media management for our restaurant chain in Hou",
+        "wrong": [
+          "urgency"
+        ]
+      },
+      {
+        "msg": "Do you do branding? Maybe for a startup later this year.",
+        "wrong": [
+          "service"
+        ]
+      },
+      {
+        "msg": "Can you build an AI virtual assistant for our bank's website? Charlott",
+        "wrong": [
+          "urgency"
+        ]
+      },
+      {
+        "msg": "Looking for SEO services. Raleigh. Budget $2,500 per month. Can start ",
+        "wrong": [
+          "intent"
+        ]
+      }
+    ]
+  },
+  "grounding": {
+    "fabricated_values_injected": 160,
+    "rejected_pct": 100.0
+  },
+  "rag": {
+    "embedding_model": "fastembed",
+    "answerable_questions": 20,
+    "unanswerable_questions": 10,
+    "hit_at_1_pct": 95.0,
+    "hit_at_3_pct": 100.0,
+    "answerable_passing_relevance_threshold_pct": 100.0,
+    "out_of_scope_correctly_refused_pct": 90.0,
+    "retrieval_latency": {
+      "p50_ms": 30.2,
+      "p95_ms": 33.6,
+      "mean_ms": 32.5,
+      "n": 20
+    }
+  },
+  "duplicate_detection": {
+    "duplicate_variants": 250,
+    "detected_pct": 100.0,
+    "distinct_leads_checked": 100,
+    "false_positive_pct": 0.0
+  },
+  "agent_workflow": {
+    "runs": 10,
+    "end_to_end_latency": {
+      "p50_ms": 6374.7,
+      "p95_ms": 6819.9,
+      "mean_ms": 6246.4,
+      "n": 10
+    },
+    "outcomes": {
+      "awaiting_approval": 10
+    },
+    "nodes": 8,
+    "execution_logs_written": 79
+  },
+  "api_latency_in_process": {
+    "GET /api/leads (search+filter)": {
+      "p50_ms": 23.1,
+      "p95_ms": 25.0,
+      "mean_ms": 23.4,
+      "n": 5
+    },
+    "GET /api/analytics/dashboard": {
+      "p50_ms": 32.1,
+      "p95_ms": 32.2,
+      "mean_ms": 31.6,
+      "n": 5
+    },
+    "POST /api/assistant/chat": {
+      "p50_ms": 5786.4,
+      "p95_ms": 5915.4,
+      "mean_ms": 5780.4,
+      "n": 5
+    },
+    "POST /api/knowledge/ask": {
+      "p50_ms": 2601.5,
+      "p95_ms": 5773.0,
+      "mean_ms": 3863.3,
+      "n": 5
+    },
+    "POST /api/agent/preview": {
+      "p50_ms": 2098.2,
+      "p95_ms": 2204.9,
+      "mean_ms": 2080.4,
+      "n": 5
+    }
+  },
+  "api_endpoints": 43,
+  "api_operations": 52,
+  "db_leads_in_benchmark": 92
+}
